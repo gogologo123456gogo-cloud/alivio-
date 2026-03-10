@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: "Lato", sans-serif;
+    background-color: var(--co-white);
+    
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+a:focus-visible {
+    outline: 2px solid var(--co-dark-green);
+    outline-offset: 3px;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+figure,
+blockquote {
+    margin: 0;
+}
+p {
+    margin: 0;
+}
+
+.container {
+    max-width: 1400px;
+    padding: 0 10px;
+    margin: 0 auto;
+}
+
+.logo {
+    width: 81px;
+    height: 24px;
+    flex-shrink: 0;
+}
+.logo:hover {
+    animation: logo-anim 0.66s ease-in-out;
+}
+.logo-link {
+    display: inline-flex;
+    align-items: center;
+}
+
+.skip-link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 10px 14px;
+    background: var(--co-white);
+    color: var(--co-black);
+    border: 2px solid var(--co-dark-green);
+    border-radius: 10px;
+    transform: translateY(-140%);
+    transition: transform 0.2s ease-in-out;
+    z-index: 1000;
+}
+.skip-link:focus {
+    transform: translateY(10px);
+}
+
+.btn {
+    border: none;
+    width: 185px;
+    height: 50px;
+    color: var(--co-white);
+    font-family: "Lato", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    border-radius: 7px;
+    background-color: var(--co-green);
+    transition:
+        border-radius 0.55s ease-in-out,
+        background-color 0.55s ease-in-out;
+}
+.btn:hover,
+.btn:focus-visible {
+    background-color: var(--co-dark-green);
+    border-radius: 30px;
+    cursor: pointer;
+}
+.btn:focus-visible {
+    outline: 3px solid rgba(255, 255, 255, 0.9);
+    outline-offset: 3px;
+}
+.btn--signin {
+    background-color: var(--co-white);
+    color: var(--co-black);
+    border-radius: 30px;
+    transition:
+        border-radius 0.55s ease-in-out,
+        background-color 0.55s ease-in-out,
+        color 0.55s ease-in-out;
+}
+.btn--signin:hover,
+.btn--signin:focus-visible {
+    border-radius: 7px;
+    background-color: var(--co-dark-green);
+    color: var(--co-white);
+    cursor: pointer;
+}
+.btn--signin:focus-visible {
+    outline: 3px solid var(--co-dark-green);
+    outline-offset: 3px;
+}
+
+@keyframes logo-anim {
+    0%,
+    100% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(5deg);
+    }
+    75% {
+        transform: rotate(-5deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+    }
+}

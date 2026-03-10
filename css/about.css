@@ -1,0 +1,84 @@
+.about {
+    background-color: var(--co-white);
+    padding: 160px 0 60px 0;
+}
+.about__sub {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--co-dark);
+}
+.about__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.about__title {
+    font-size: 50px;
+    font-weight: 700;
+    color: var(--co-light-green);
+    max-width: 500px;
+    position: relative;
+}
+.about__title::before {
+    position: absolute;
+    content: 'How it works';
+    top: -20px;
+    left: 0px;
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--co-dark);
+}
+.about__desk {
+    font-size: 20px;
+    font-weight: 500;
+    max-width: 600px;
+}
+
+.about__cards {
+    margin-top: 70px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    align-items: start;
+    flex-wrap: wrap;
+}
+
+.about__cards .card:nth-child(2) {
+    margin: 250px 0 0 0;
+}
+
+@media (max-width: 1250px) {
+    .about__sub {
+        max-width: 600px;
+        text-align: center;
+    }
+    .about__content {
+        align-items: center;
+        justify-content: start;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .about__desk {
+        max-width: 500px;
+    }
+    .about__cards {
+        align-items: center;
+        justify-content: start;
+        flex-direction: column;
+    }
+    .about__cards .card:nth-child(2) {
+        margin: 0;
+    }
+    
+}
+@media (max-width: 576px) {
+    .about__content {
+        padding: 0 15px
+    }
+    .about__title {
+        font-size: 35px ;
+    }
+    .about__desk {
+        font-size: 16px;
+    }
+}
